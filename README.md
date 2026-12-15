@@ -49,7 +49,7 @@
 
 ### 📊 GitHub Stats
 
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yousefdergham&show_icons=true&locale=en&layout=compact&theme=radical" alt="most used languages" />
+<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=seddik2&show_icons=true&locale=en&layout=compact&theme=radical" alt="most used languages" />
 
 <br><br><br><br><br><br><br>
 
