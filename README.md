@@ -14,8 +14,8 @@
 
 ---
 
-- 🧠 I'm a **Machine Learning Engineer** at Ostimteknik University  
-- 👨‍🎓 Currently studying **Computer Science**, focusing on AI, ML, and Data Science  
+- 🧠 I'm a **AI Engineer** at Ostimteknik University  
+- 👨‍🎓 Software Engineering graduate with High Honours, focused on AI, Machine Learning, and Data Science.  
 - 🔭 I’m passionate about solving real-world problems with machine learning  
 - ☕ Fun Fact: My perfect model isn't complete without coffee and good data!
 
